@@ -1,0 +1,8 @@
+id,name,style,category,source_url,author,width_cm,depth_cm,height_cm,front,polygons,notes
+armchair_scandi,Grey cushioned armchair,scandinavian,armchair,https://3dwarehouse.sketchup.com/model/12b3f065-6f86-4986-b67e-3a593e274582/Armchair,,67,60,74,right,28796,her armchair_1; front faces +X in the file
+dining_chair_scandi,Wooden dining chair,scandinavian,dining_chair,https://3dwarehouse.sketchup.com/model/9e068e59-f234-4a9c-8eb2-04f2886f96c2/Dining-chair,,57,55,84,facing viewer,21026,her dining_chair
+dining_table_scandi,Cross dining table,scandinavian,dining_table,https://3dwarehouse.sketchup.com/model/8f71a1b5-ee40-4446-b099-bc67ed518040/Dining-Table,,200,100,90,right,312,her dining_table; long side along Y in the file
+floor_lamp_scandi,Floor lamp,scandinavian,lamp,https://3dwarehouse.sketchup.com/model/d4dba7f3efa5e3cbe4f6d72550b42e3a/floor-lamp,,50,50,179,facing viewer,2504,her floor_lamp
+rug_scandi,Modern rug,scandinavian,rug,https://3dwarehouse.sketchup.com/model/44ed277992439a456a10ecc70c189d3/3D-Rug-Area-26,,229,300,1,facing viewer,68,her rug
+bookshelf_scandi,Zig zag bookshelf,scandinavian,bookshelf,https://3dwarehouse.sketchup.com/model/b73e2f00-534a-4a6a-8957-cce1940c4108/BOOKSHELF,,150,32,200,facing viewer,80332,heavy (books/vases) - replace later if FPS is low
+tv_unit_scandi,TV wall unit,scandinavian,tv_unit,https://3dwarehouse.sketchup.com/model/u19ec3772-724a-4137-860c-3d3e0325bd7f/Tv-unit,,214,38,218,facing viewer,124474,her tv_unit_2; heavy - replace with a lighter one later

@@ -1,0 +1,536 @@
+{
+  "version": 1,
+  "name": "Demo apartment (3 rooms)",
+  "units": "meters",
+  "active_style": "scandinavian",
+  "rooms": [
+    {
+      "id": "living",
+      "type": "living_room",
+      "name": "Living / dining",
+      "floor_polygon": [[0, 0], [5.2, 0], [5.2, 4.2], [1.6, 4.2], [1.6, 3], [0, 3]],
+      "ceiling_height": 2.7,
+      "openings": [
+        {
+          "kind": "window",
+          "wall_index": 0,
+          "offset": 1,
+          "width": 1.6,
+          "height": 1.3,
+          "sill": 0.9
+        },
+        {
+          "kind": "door",
+          "wall_index": 1,
+          "offset": 2.2,
+          "width": 0.9,
+          "height": 2.1,
+          "swing": "out",
+          "connects_to": "bedroom"
+        },
+        {
+          "kind": "door",
+          "wall_index": 2,
+          "offset": 0.4,
+          "width": 0.9,
+          "height": 2.1,
+          "swing": "out",
+          "connects_to": "study"
+        },
+        {
+          "kind": "door",
+          "wall_index": 5,
+          "offset": 0.5,
+          "width": 0.95,
+          "height": 2.1,
+          "swing": "in_right",
+          "connects_to": "entrance"
+        }
+      ],
+      "designs": {
+        "scandinavian": {
+          "wall_materials": ["paint:#A7B8AE", "paint:#EEEAE3", "paint:#EEEAE3", "paint:#EEEAE3", "paint:#EEEAE3", "paint:#EEEAE3"],
+          "floor_material": "oak_light",
+          "furniture": [
+            {
+              "asset": "sofa_scandi_3seat",
+              "role": "sofa",
+              "pos": [3.5524, 0.4548],
+              "rot_deg": 0
+            },
+            {
+              "asset": "tv_unit_scandi",
+              "role": "tv",
+              "pos": [3.0455, 3.9928],
+              "rot_deg": 180
+            },
+            {
+              "asset": "coffee_table_scandi",
+              "role": "coffee_table",
+              "pos": [3.3139, 1.8356],
+              "rot_deg": 0
+            },
+            {
+              "asset": "rug_scandi",
+              "role": "rug",
+              "pos": [3.312, 1.8814],
+              "rot_deg": 0
+            },
+            {
+              "asset": "armchair_scandi",
+              "role": "armchair",
+              "pos": [2.1897, 2.0457],
+              "rot_deg": -90
+            },
+            {
+              "asset": "floor_lamp_scandi",
+              "role": "lamp",
+              "pos": [4.9992, 0.1898],
+              "rot_deg": 0
+            },
+            {
+              "asset": "dining_table_scandi",
+              "role": "dining_table",
+              "pos": [1.1454, 1.0225],
+              "rot_deg": 180
+            },
+            {
+              "asset": "dining_chair_scandi",
+              "role": "chair_1",
+              "pos": [1.1793, 1.8794],
+              "rot_deg": 180
+            },
+            {
+              "asset": "dining_chair_scandi",
+              "role": "chair_2",
+              "pos": [1.1423, 0.2907],
+              "rot_deg": 0
+            },
+            {
+              "asset": "dining_chair_scandi",
+              "role": "chair_3",
+              "pos": [2.2361, 1.2356],
+              "rot_deg": 90
+            },
+            {
+              "asset": "dining_chair_scandi",
+              "role": "chair_4",
+              "pos": [2.2414, 0.7827],
+              "rot_deg": 90
+            },
+            {
+              "asset": "plant_tall",
+              "role": "plant",
+              "pos": [4.965, 1.7797],
+              "rot_deg": 90
+            }
+          ]
+        },
+        "industrial": {
+          "wall_materials": ["brick:#9A5B45", "paint:#D9D6D0", "paint:#D9D6D0", "paint:#D9D6D0", "paint:#D9D6D0", "paint:#D9D6D0"],
+          "floor_material": "concrete_polished",
+          "furniture": [
+            {
+              "asset": "sofa_ind_leather",
+              "role": "sofa",
+              "pos": [1.4857, 0.4803],
+              "rot_deg": 0
+            },
+            {
+              "asset": "tv_unit_ind",
+              "role": "tv",
+              "pos": [4.965, 0.9004],
+              "rot_deg": 90
+            },
+            {
+              "asset": "coffee_table_ind",
+              "role": "coffee_table",
+              "pos": [1.8004, 1.6167],
+              "rot_deg": 180
+            },
+            {
+              "asset": "rug_ind",
+              "role": "rug",
+              "pos": [1.8195, 1.5448],
+              "rot_deg": 180
+            },
+            {
+              "asset": "armchair_ind_leather",
+              "role": "armchair",
+              "pos": [1.4728, 2.5621],
+              "rot_deg": 180
+            },
+            {
+              "asset": "floor_lamp_ind",
+              "role": "lamp",
+              "pos": [2.921, 0.2553],
+              "rot_deg": 0
+            },
+            {
+              "asset": "dining_table_ind",
+              "role": "dining_table",
+              "pos": [2.6603, 3.2219],
+              "rot_deg": 90
+            },
+            {
+              "asset": "dining_chair_ind",
+              "role": "chair_1",
+              "pos": [2.672, 2.0456],
+              "rot_deg": 0
+            },
+            {
+              "asset": "dining_chair_ind",
+              "role": "chair_2",
+              "pos": [3.5373, 2.944],
+              "rot_deg": 90
+            },
+            {
+              "asset": "dining_chair_ind",
+              "role": "chair_3",
+              "pos": [1.8863, 3.2259],
+              "rot_deg": -90
+            },
+            {
+              "asset": "dining_chair_ind",
+              "role": "chair_4",
+              "pos": [3.4709, 3.3954],
+              "rot_deg": 90
+            }
+          ]
+        },
+        "japandi": {
+          "wall_materials": ["wallpaper:linen:#CDBFA8", "paint:#E9E2D6", "paint:#E9E2D6", "paint:#E9E2D6", "paint:#E9E2D6", "paint:#E9E2D6"],
+          "floor_material": "ash_pale",
+          "furniture": [
+            {
+              "asset": "sofa_japandi_low",
+              "role": "sofa",
+              "pos": [1.3981, 0.46],
+              "rot_deg": 0
+            },
+            {
+              "asset": "tv_unit_japandi",
+              "role": "tv",
+              "pos": [4.9921, 0.8521],
+              "rot_deg": 90
+            },
+            {
+              "asset": "coffee_table_japandi",
+              "role": "coffee_table",
+              "pos": [1.6505, 1.6615],
+              "rot_deg": 180
+            },
+            {
+              "asset": "rug_japandi",
+              "role": "rug",
+              "pos": [1.713, 1.5601],
+              "rot_deg": 180
+            },
+            {
+              "asset": "pouf_japandi",
+              "role": "pouf_1",
+              "pos": [2.7338, 1.6691],
+              "rot_deg": 90
+            },
+            {
+              "asset": "dining_table_japandi",
+              "role": "dining_table",
+              "pos": [2.3413, 2.6117],
+              "rot_deg": -90
+            },
+            {
+              "asset": "dining_chair_scandi",
+              "role": "chair_1",
+              "pos": [2.3425, 3.4933],
+              "rot_deg": 180
+            },
+            {
+              "asset": "dining_chair_scandi",
+              "role": "chair_2",
+              "pos": [3.2576, 2.6147],
+              "rot_deg": 90
+            },
+            {
+              "asset": "dining_chair_scandi",
+              "role": "chair_3",
+              "pos": [1.3474, 2.6112],
+              "rot_deg": -90
+            },
+            {
+              "asset": "bonsai_low",
+              "role": "planter",
+              "pos": [3.6852, 0.21],
+              "rot_deg": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bedroom",
+      "type": "bedroom",
+      "name": "Bedroom",
+      "floor_polygon": [[5.32, 0], [8.92, 0], [8.92, 3.4], [5.32, 3.4]],
+      "ceiling_height": 2.7,
+      "openings": [
+        {
+          "kind": "window",
+          "wall_index": 1,
+          "offset": 1,
+          "width": 1.4,
+          "height": 1.3,
+          "sill": 0.9
+        },
+        {
+          "kind": "door",
+          "wall_index": 3,
+          "offset": 0.3,
+          "width": 0.9,
+          "height": 2.1,
+          "swing": "in_left",
+          "connects_to": "living"
+        }
+      ],
+      "designs": {
+        "scandinavian": {
+          "wall_materials": ["paint:#A7B8AE", "paint:#EEEAE3", "paint:#EEEAE3", "paint:#EEEAE3"],
+          "floor_material": "oak_light",
+          "furniture": [
+            {
+              "asset": "bed_scandi_queen",
+              "role": "bed",
+              "pos": [7.4706, 1.0529],
+              "rot_deg": 0
+            },
+            {
+              "asset": "nightstand_scandi",
+              "role": "nightstand_l",
+              "pos": [6.3944, 0.2029],
+              "rot_deg": 0
+            },
+            {
+              "asset": "nightstand_scandi",
+              "role": "nightstand_r",
+              "pos": [8.5653, 0.2029],
+              "rot_deg": 0
+            },
+            {
+              "asset": "wardrobe_scandi",
+              "role": "wardrobe",
+              "pos": [6.9165, 3.0996],
+              "rot_deg": 180
+            },
+            {
+              "asset": "reading_chair_scandi",
+              "role": "chair",
+              "pos": [5.7196, 0.6263],
+              "rot_deg": 0
+            },
+            {
+              "asset": "plant_tall",
+              "role": "plant",
+              "pos": [8.6807, 2.7794],
+              "rot_deg": 90
+            }
+          ]
+        },
+        "industrial": {
+          "wall_materials": ["brick:#9A5B45", "paint:#D9D6D0", "paint:#D9D6D0", "paint:#D9D6D0"],
+          "floor_material": "walnut_dark",
+          "furniture": [
+            {
+              "asset": "bed_ind",
+              "role": "bed",
+              "pos": [6.9312, 1.0294],
+              "rot_deg": 0
+            },
+            {
+              "asset": "nightstand_ind",
+              "role": "nightstand_l",
+              "pos": [5.7566, 0.2044],
+              "rot_deg": 0
+            },
+            {
+              "asset": "nightstand_ind",
+              "role": "nightstand_r",
+              "pos": [8.0064, 0.2044],
+              "rot_deg": 0
+            },
+            {
+              "asset": "wardrobe_ind",
+              "role": "wardrobe",
+              "pos": [8.66, 2.7994],
+              "rot_deg": 90
+            }
+          ]
+        },
+        "japandi": {
+          "wall_materials": ["paint:#E9E2D6", "wallpaper:linen:#CDBFA8", "paint:#E9E2D6", "paint:#E9E2D6"],
+          "floor_material": "ash_pale",
+          "furniture": [
+            {
+              "asset": "bed_japandi_platform",
+              "role": "bed",
+              "pos": [7.835, 1.6083],
+              "rot_deg": 90
+            },
+            {
+              "asset": "nightstand_japandi",
+              "role": "nightstand_l",
+              "pos": [8.71, 0.386],
+              "rot_deg": 90
+            },
+            {
+              "asset": "nightstand_japandi",
+              "role": "nightstand_r",
+              "pos": [8.71, 2.8177],
+              "rot_deg": 90
+            },
+            {
+              "asset": "wardrobe_japandi",
+              "role": "wardrobe",
+              "pos": [6.0564, 0.31],
+              "rot_deg": 0
+            },
+            {
+              "asset": "bonsai_low",
+              "role": "planter",
+              "pos": [5.53, 1.6326],
+              "rot_deg": -90
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "study",
+      "type": "study",
+      "name": "Study",
+      "floor_polygon": [[2.4, 4.32], [5.2, 4.32], [5.2, 7.12], [2.4, 7.12]],
+      "ceiling_height": 2.7,
+      "openings": [
+        {
+          "kind": "door",
+          "wall_index": 0,
+          "offset": 1.5,
+          "width": 0.9,
+          "height": 2.1,
+          "swing": "in_right",
+          "connects_to": "living"
+        },
+        {
+          "kind": "window",
+          "wall_index": 2,
+          "offset": 0.8,
+          "width": 1.2,
+          "height": 1.3,
+          "sill": 0.9
+        }
+      ],
+      "designs": {
+        "scandinavian": {
+          "wall_materials": ["paint:#EEEAE3", "paint:#EEEAE3", "paint:#EEEAE3", "paint:#A7B8AE"],
+          "floor_material": "oak_light",
+          "furniture": [
+            {
+              "asset": "desk_scandi",
+              "role": "desk",
+              "pos": [2.71, 6.2746],
+              "rot_deg": -90
+            },
+            {
+              "asset": "desk_chair_scandi",
+              "role": "desk_chair",
+              "pos": [3.3728, 6.3894],
+              "rot_deg": 90
+            },
+            {
+              "asset": "bookshelf_scandi",
+              "role": "bookshelf",
+              "pos": [3.3632, 4.498],
+              "rot_deg": 0
+            },
+            {
+              "asset": "reading_chair_scandi",
+              "role": "reading_chair",
+              "pos": [4.5133, 6.0793],
+              "rot_deg": 180
+            },
+            {
+              "asset": "plant_tall",
+              "role": "plant",
+              "pos": [2.6799, 4.555],
+              "rot_deg": 0
+            }
+          ]
+        },
+        "industrial": {
+          "wall_materials": ["paint:#D9D6D0", "paint:#D9D6D0", "brick:#9A5B45", "paint:#D9D6D0"],
+          "floor_material": "concrete_polished",
+          "furniture": [
+            {
+              "asset": "desk_ind",
+              "role": "desk",
+              "pos": [3.2265, 6.785],
+              "rot_deg": 180
+            },
+            {
+              "asset": "desk_chair_ind",
+              "role": "desk_chair",
+              "pos": [3.1611, 6.0851],
+              "rot_deg": 180
+            },
+            {
+              "asset": "bookshelf_ind",
+              "role": "bookshelf",
+              "pos": [2.6, 4.8761],
+              "rot_deg": -90
+            },
+            {
+              "asset": "armchair_ind_leather",
+              "role": "armchair",
+              "pos": [4.6671, 6.0031],
+              "rot_deg": 90
+            }
+          ]
+        },
+        "japandi": {
+          "wall_materials": ["paint:#E9E2D6", "paint:#E9E2D6", "paint:#E9E2D6", "wallpaper:linen:#CDBFA8"],
+          "floor_material": "ash_pale",
+          "furniture": [
+            {
+              "asset": "desk_japandi",
+              "role": "desk",
+              "pos": [2.71, 5.6237],
+              "rot_deg": -90
+            },
+            {
+              "asset": "desk_chair_scandi",
+              "role": "desk_chair",
+              "pos": [3.3513, 5.5931],
+              "rot_deg": -90
+            },
+            {
+              "asset": "bookshelf_scandi",
+              "role": "bookshelf",
+              "pos": [5.015, 6.5217],
+              "rot_deg": 90
+            },
+            {
+              "asset": "bonsai_low",
+              "role": "planter",
+              "pos": [2.61, 6.5365],
+              "rot_deg": -90
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "anchors": {
+    "origin_room": "living",
+    "origin_corner": 0,
+    "origin_next_corner": -1,
+    "alignment": "corner_taps"
+  }
+}

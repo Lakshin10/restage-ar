@@ -1,0 +1,114 @@
+{
+  "_comment": "Style presets: wall paint, accent wall (behind the sofa/bed/desk), floor per room type, furniture per room type with design relations. Relation types: in_front_of, facing, beside (side any/left/right), around, near, under. min/max in meters.",
+  "styles": [
+    {
+      "id": "scandinavian",
+      "name": "Scandinavian",
+      "wall_paint": "#EEEAE3",
+      "accent_wall": "paint:#A7B8AE",
+      "default_floor": "oak_light",
+      "floors": {"living_room": "oak_light", "bedroom": "oak_light", "study": "oak_light", "bathroom": "concrete_polished"},
+      "rooms": {
+        "living_room": [
+          {"role": "sofa", "asset": "sofa_scandi_3seat", "priority": 10},
+          {"role": "tv", "asset": "tv_unit_scandi", "priority": 9, "relations": [{"type": "facing", "target": "sofa", "min": 2.0, "max": 3.7, "weight": 1.5}]},
+          {"role": "coffee_table", "asset": "coffee_table_scandi", "priority": 8, "relations": [{"type": "in_front_of", "target": "sofa", "min": 0.35, "max": 0.55}]},
+          {"role": "rug", "asset": "rug_scandi", "priority": 4, "optional": true, "relations": [{"type": "under", "target": "coffee_table", "min": 0.0, "max": 0.25}]},
+          {"role": "armchair", "asset": "armchair_scandi", "priority": 5, "optional": true, "relations": [{"type": "around", "target": "coffee_table", "min": 0.35, "max": 0.8}]},
+          {"role": "lamp", "asset": "floor_lamp_scandi", "priority": 3, "optional": true, "relations": [{"type": "beside", "target": "sofa", "min": 0.03, "max": 0.3}]},
+          {"role": "dining_table", "asset": "dining_table_scandi", "priority": 7},
+          {"role": "chair_1", "asset": "dining_chair_scandi", "priority": 6, "relations": [{"type": "around", "target": "dining_table", "min": 0.27, "max": 0.45}]},
+          {"role": "chair_2", "asset": "dining_chair_scandi", "priority": 6, "relations": [{"type": "around", "target": "dining_table", "min": 0.27, "max": 0.45}]},
+          {"role": "chair_3", "asset": "dining_chair_scandi", "priority": 2, "optional": true, "relations": [{"type": "around", "target": "dining_table", "min": 0.27, "max": 0.45}]},
+          {"role": "chair_4", "asset": "dining_chair_scandi", "priority": 2, "optional": true, "relations": [{"type": "around", "target": "dining_table", "min": 0.27, "max": 0.45}]},
+          {"role": "plant", "asset": "plant_tall", "priority": 1, "optional": true}
+        ],
+        "bedroom": [
+          {"role": "bed", "asset": "bed_scandi_queen", "priority": 10},
+          {"role": "nightstand_l", "asset": "nightstand_scandi", "priority": 6, "relations": [{"type": "beside", "target": "bed", "side": "left", "min": 0.02, "max": 0.15}]},
+          {"role": "nightstand_r", "asset": "nightstand_scandi", "priority": 4, "optional": true, "relations": [{"type": "beside", "target": "bed", "side": "right", "min": 0.02, "max": 0.15}]},
+          {"role": "wardrobe", "asset": "wardrobe_scandi", "priority": 8},
+          {"role": "chair", "asset": "reading_chair_scandi", "priority": 2, "optional": true},
+          {"role": "plant", "asset": "plant_tall", "priority": 1, "optional": true}
+        ],
+        "study": [
+          {"role": "desk", "asset": "desk_scandi", "priority": 10},
+          {"role": "desk_chair", "asset": "desk_chair_scandi", "priority": 9, "relations": [{"type": "in_front_of", "target": "desk", "min": 0.0, "max": 0.15}]},
+          {"role": "bookshelf", "asset": "bookshelf_scandi", "priority": 6},
+          {"role": "reading_chair", "asset": "reading_chair_scandi", "priority": 3, "optional": true},
+          {"role": "plant", "asset": "plant_tall", "priority": 1, "optional": true}
+        ]
+      }
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial",
+      "wall_paint": "#D9D6D0",
+      "accent_wall": "brick:#9A5B45",
+      "default_floor": "concrete_polished",
+      "floors": {"living_room": "concrete_polished", "bedroom": "walnut_dark", "study": "concrete_polished"},
+      "rooms": {
+        "living_room": [
+          {"role": "sofa", "asset": "sofa_ind_leather", "priority": 10},
+          {"role": "tv", "asset": "tv_unit_ind", "priority": 9, "relations": [{"type": "facing", "target": "sofa", "min": 2.0, "max": 3.7, "weight": 1.5}]},
+          {"role": "coffee_table", "asset": "coffee_table_ind", "priority": 8, "relations": [{"type": "in_front_of", "target": "sofa", "min": 0.35, "max": 0.55}]},
+          {"role": "rug", "asset": "rug_ind", "priority": 4, "optional": true, "relations": [{"type": "under", "target": "coffee_table", "min": 0.0, "max": 0.25}]},
+          {"role": "armchair", "asset": "armchair_ind_leather", "priority": 5, "optional": true, "relations": [{"type": "around", "target": "coffee_table", "min": 0.35, "max": 0.8}]},
+          {"role": "lamp", "asset": "floor_lamp_ind", "priority": 3, "optional": true, "relations": [{"type": "beside", "target": "sofa", "min": 0.03, "max": 0.3}]},
+          {"role": "dining_table", "asset": "dining_table_ind", "priority": 7},
+          {"role": "chair_1", "asset": "dining_chair_ind", "priority": 6, "relations": [{"type": "around", "target": "dining_table", "min": 0.27, "max": 0.45}]},
+          {"role": "chair_2", "asset": "dining_chair_ind", "priority": 6, "relations": [{"type": "around", "target": "dining_table", "min": 0.27, "max": 0.45}]},
+          {"role": "chair_3", "asset": "dining_chair_ind", "priority": 2, "optional": true, "relations": [{"type": "around", "target": "dining_table", "min": 0.27, "max": 0.45}]},
+          {"role": "chair_4", "asset": "dining_chair_ind", "priority": 2, "optional": true, "relations": [{"type": "around", "target": "dining_table", "min": 0.27, "max": 0.45}]}
+        ],
+        "bedroom": [
+          {"role": "bed", "asset": "bed_ind", "priority": 10},
+          {"role": "nightstand_l", "asset": "nightstand_ind", "priority": 6, "relations": [{"type": "beside", "target": "bed", "side": "left", "min": 0.02, "max": 0.15}]},
+          {"role": "nightstand_r", "asset": "nightstand_ind", "priority": 4, "optional": true, "relations": [{"type": "beside", "target": "bed", "side": "right", "min": 0.02, "max": 0.15}]},
+          {"role": "wardrobe", "asset": "wardrobe_ind", "priority": 8}
+        ],
+        "study": [
+          {"role": "desk", "asset": "desk_ind", "priority": 10},
+          {"role": "desk_chair", "asset": "desk_chair_ind", "priority": 9, "relations": [{"type": "in_front_of", "target": "desk", "min": 0.0, "max": 0.15}]},
+          {"role": "bookshelf", "asset": "bookshelf_ind", "priority": 6},
+          {"role": "armchair", "asset": "armchair_ind_leather", "priority": 3, "optional": true}
+        ]
+      }
+    },
+    {
+      "id": "japandi",
+      "name": "Japandi",
+      "wall_paint": "#E9E2D6",
+      "accent_wall": "wallpaper:linen:#CDBFA8",
+      "default_floor": "ash_pale",
+      "floors": {"living_room": "ash_pale", "bedroom": "ash_pale", "study": "ash_pale"},
+      "rooms": {
+        "living_room": [
+          {"role": "sofa", "asset": "sofa_japandi_low", "priority": 10},
+          {"role": "tv", "asset": "tv_unit_japandi", "priority": 9, "relations": [{"type": "facing", "target": "sofa", "min": 2.0, "max": 3.7, "weight": 1.5}]},
+          {"role": "coffee_table", "asset": "coffee_table_japandi", "priority": 8, "relations": [{"type": "in_front_of", "target": "sofa", "min": 0.35, "max": 0.55}]},
+          {"role": "rug", "asset": "rug_japandi", "priority": 4, "optional": true, "relations": [{"type": "under", "target": "coffee_table", "min": 0.0, "max": 0.25}]},
+          {"role": "pouf_1", "asset": "pouf_japandi", "priority": 3, "optional": true, "relations": [{"type": "around", "target": "coffee_table", "min": 0.3, "max": 0.6}]},
+          {"role": "dining_table", "asset": "dining_table_japandi", "priority": 7},
+          {"role": "chair_1", "asset": "dining_chair_scandi", "priority": 6, "relations": [{"type": "around", "target": "dining_table", "min": 0.27, "max": 0.45}]},
+          {"role": "chair_2", "asset": "dining_chair_scandi", "priority": 6, "relations": [{"type": "around", "target": "dining_table", "min": 0.27, "max": 0.45}]},
+          {"role": "chair_3", "asset": "dining_chair_scandi", "priority": 2, "optional": true, "relations": [{"type": "around", "target": "dining_table", "min": 0.27, "max": 0.45}]},
+          {"role": "planter", "asset": "bonsai_low", "priority": 1, "optional": true}
+        ],
+        "bedroom": [
+          {"role": "bed", "asset": "bed_japandi_platform", "priority": 10},
+          {"role": "nightstand_l", "asset": "nightstand_japandi", "priority": 6, "relations": [{"type": "beside", "target": "bed", "side": "left", "min": 0.02, "max": 0.15}]},
+          {"role": "nightstand_r", "asset": "nightstand_japandi", "priority": 4, "optional": true, "relations": [{"type": "beside", "target": "bed", "side": "right", "min": 0.02, "max": 0.15}]},
+          {"role": "wardrobe", "asset": "wardrobe_japandi", "priority": 8},
+          {"role": "planter", "asset": "bonsai_low", "priority": 1, "optional": true}
+        ],
+        "study": [
+          {"role": "desk", "asset": "desk_japandi", "priority": 10},
+          {"role": "desk_chair", "asset": "desk_chair_scandi", "priority": 9, "relations": [{"type": "in_front_of", "target": "desk", "min": 0.0, "max": 0.15}]},
+          {"role": "bookshelf", "asset": "bookshelf_scandi", "priority": 6},
+          {"role": "planter", "asset": "bonsai_low", "priority": 1, "optional": true}
+        ]
+      }
+    }
+  ]
+}

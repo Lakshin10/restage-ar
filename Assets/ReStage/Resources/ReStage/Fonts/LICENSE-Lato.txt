@@ -1,0 +1,3 @@
+Lato fonts (Regular, Bold), converted from the lato-font package (WOFF -> TTF, unmodified glyphs).
+Copyright (c) 2010-2014 by tyPoland Lukasz Dziedzic (team@latofonts.com) with Reserved Font Name "Lato".
+Licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org

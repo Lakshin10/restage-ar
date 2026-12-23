@@ -1,0 +1,568 @@
+{
+  "_comment": "size = [width, depth, height] in meters; the item's front faces local +Z. 'model' is a path under Resources/ReStage/Models (leave empty for a placeholder box). Clearances: walking/usage space per side.",
+  "items": [
+    {
+      "id": "sofa_scandi_3seat",
+      "name": "3-seat sofa (fabric)",
+      "category": "sofa",
+      "size": [2.1, 0.88, 0.8],
+      "against_wall": true,
+      "anchor": true,
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.75
+        }
+      ],
+      "color": "#B9BDB5",
+      "model": ""
+    },
+    {
+      "id": "armchair_scandi",
+      "name": "Grey cushioned armchair",
+      "category": "armchair",
+      "size": [0.67, 0.6, 0.74],
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.5
+        }
+      ],
+      "color": "#C9A27E",
+      "model": "armchair_scandi",
+      "model_rot_deg": -90,
+      "model_fit": "stretch",
+      "source_url": "https://3dwarehouse.sketchup.com/model/12b3f065-6f86-4986-b67e-3a593e274582/Armchair",
+      "style": "scandinavian"
+    },
+    {
+      "id": "coffee_table_scandi",
+      "name": "Round coffee table (oak)",
+      "category": "coffee_table",
+      "size": [0.8, 0.8, 0.42],
+      "color": "#D8BE94",
+      "model": ""
+    },
+    {
+      "id": "tv_unit_scandi",
+      "name": "TV wall unit",
+      "category": "tv_unit",
+      "size": [2.14, 0.38, 2.18],
+      "against_wall": true,
+      "anchor": true,
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.5
+        }
+      ],
+      "color": "#E6DCCB",
+      "model": "tv_unit_scandi",
+      "model_rot_deg": 180,
+      "model_fit": "stretch",
+      "source_url": "https://3dwarehouse.sketchup.com/model/u19ec3772-724a-4137-860c-3d3e0325bd7f/Tv-unit",
+      "style": "scandinavian"
+    },
+    {
+      "id": "rug_scandi",
+      "name": "Modern rug",
+      "category": "rug",
+      "size": [2.29, 3, 0.01],
+      "layer": "floor",
+      "color": "#DCD6CC",
+      "model": "rug_scandi",
+      "model_rot_deg": 180,
+      "model_fit": "stretch",
+      "against_wall": false,
+      "anchor": false,
+      "clearance": [],
+      "source_url": "https://3dwarehouse.sketchup.com/model/44ed277992439a456a10ecc70c189d3/3D-Rug-Area-26",
+      "style": "scandinavian"
+    },
+    {
+      "id": "floor_lamp_scandi",
+      "name": "Floor lamp",
+      "category": "lamp",
+      "size": [0.5, 0.5, 1.79],
+      "color": "#F2EEE6",
+      "model": "floor_lamp_scandi",
+      "model_rot_deg": 180,
+      "model_fit": "stretch",
+      "against_wall": false,
+      "anchor": false,
+      "clearance": [],
+      "layer": "object",
+      "source_url": "https://3dwarehouse.sketchup.com/model/d4dba7f3efa5e3cbe4f6d72550b42e3a/floor-lamp",
+      "style": "scandinavian"
+    },
+    {
+      "id": "plant_tall",
+      "name": "Fiddle-leaf fig",
+      "category": "plant",
+      "size": [0.45, 0.45, 1.4],
+      "against_wall": true,
+      "color": "#5E8C5A",
+      "model": ""
+    },
+    {
+      "id": "dining_table_scandi",
+      "name": "Cross dining table",
+      "category": "dining_table",
+      "size": [2, 1, 0.9],
+      "color": "#D8BE94",
+      "model": "dining_table_scandi",
+      "model_rot_deg": -90,
+      "model_fit": "stretch",
+      "against_wall": false,
+      "anchor": false,
+      "clearance": [],
+      "layer": "object",
+      "source_url": "https://3dwarehouse.sketchup.com/model/8f71a1b5-ee40-4446-b099-bc67ed518040/Dining-Table",
+      "style": "scandinavian"
+    },
+    {
+      "id": "dining_chair_scandi",
+      "name": "Wooden dining chair",
+      "category": "dining_chair",
+      "size": [0.57, 0.55, 0.84],
+      "clearance": [
+        {
+          "side": "back",
+          "depth": 0.35
+        }
+      ],
+      "color": "#CBB08A",
+      "model": "dining_chair_scandi",
+      "model_rot_deg": 180,
+      "model_fit": "stretch",
+      "source_url": "https://3dwarehouse.sketchup.com/model/9e068e59-f234-4a9c-8eb2-04f2886f96c2/Dining-chair",
+      "style": "scandinavian"
+    },
+    {
+      "id": "bed_scandi_queen",
+      "name": "Queen bed 160x200",
+      "category": "bed",
+      "size": [1.65, 2.1, 0.95],
+      "against_wall": true,
+      "anchor": true,
+      "clearance": [
+        {
+          "side": "left",
+          "depth": 0.55
+        },
+        {
+          "side": "right",
+          "depth": 0.55
+        },
+        {
+          "side": "front",
+          "depth": 0.6
+        }
+      ],
+      "color": "#E9E4DA",
+      "model": ""
+    },
+    {
+      "id": "nightstand_scandi",
+      "name": "Nightstand",
+      "category": "nightstand",
+      "size": [0.45, 0.4, 0.55],
+      "against_wall": true,
+      "color": "#D8BE94",
+      "model": ""
+    },
+    {
+      "id": "wardrobe_scandi",
+      "name": "Wardrobe 2-door",
+      "category": "wardrobe",
+      "size": [1, 0.6, 2],
+      "against_wall": true,
+      "anchor": true,
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.7
+        }
+      ],
+      "color": "#F1EEE8",
+      "model": ""
+    },
+    {
+      "id": "desk_scandi",
+      "name": "Desk 120x60",
+      "category": "desk",
+      "size": [1.2, 0.6, 0.75],
+      "against_wall": true,
+      "anchor": true,
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.75
+        }
+      ],
+      "color": "#D8BE94",
+      "model": ""
+    },
+    {
+      "id": "desk_chair_scandi",
+      "name": "Desk chair",
+      "category": "desk_chair",
+      "size": [0.55, 0.55, 0.95],
+      "color": "#8F8A83",
+      "model": ""
+    },
+    {
+      "id": "bookshelf_scandi",
+      "name": "Zig zag bookshelf",
+      "category": "bookshelf",
+      "size": [1.5, 0.32, 2],
+      "against_wall": true,
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.6
+        }
+      ],
+      "color": "#EFEAE1",
+      "model": "bookshelf_scandi",
+      "model_rot_deg": 180,
+      "model_fit": "stretch",
+      "source_url": "https://3dwarehouse.sketchup.com/model/b73e2f00-534a-4a6a-8957-cce1940c4108/BOOKSHELF",
+      "style": "scandinavian"
+    },
+    {
+      "id": "reading_chair_scandi",
+      "name": "Reading chair",
+      "category": "armchair",
+      "size": [0.7, 0.75, 0.85],
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.45
+        }
+      ],
+      "color": "#B7C4C0",
+      "model": ""
+    },
+    {
+      "id": "sofa_ind_leather",
+      "name": "Leather sofa",
+      "category": "sofa",
+      "size": [2.2, 0.95, 0.82],
+      "against_wall": true,
+      "anchor": true,
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.75
+        }
+      ],
+      "color": "#6B4A35",
+      "model": ""
+    },
+    {
+      "id": "armchair_ind_leather",
+      "name": "Leather club chair",
+      "category": "armchair",
+      "size": [0.85, 0.85, 0.8],
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.5
+        }
+      ],
+      "color": "#7A5238",
+      "model": ""
+    },
+    {
+      "id": "coffee_table_ind",
+      "name": "Steel + reclaimed wood coffee table",
+      "category": "coffee_table",
+      "size": [1.1, 0.6, 0.45],
+      "color": "#5A4636",
+      "model": ""
+    },
+    {
+      "id": "tv_unit_ind",
+      "name": "Metal TV console + TV",
+      "category": "tv_unit",
+      "size": [1.8, 0.45, 1.25],
+      "against_wall": true,
+      "anchor": true,
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.5
+        }
+      ],
+      "color": "#3B3B3B",
+      "model": ""
+    },
+    {
+      "id": "rug_ind",
+      "name": "Vintage rug 230x160",
+      "category": "rug",
+      "size": [2.3, 1.6, 0.01],
+      "layer": "floor",
+      "color": "#8C5A4A",
+      "model": ""
+    },
+    {
+      "id": "floor_lamp_ind",
+      "name": "Tripod lamp",
+      "category": "lamp",
+      "size": [0.5, 0.5, 1.6],
+      "color": "#2E2E2E",
+      "model": ""
+    },
+    {
+      "id": "dining_table_ind",
+      "name": "Plank dining table 160x90",
+      "category": "dining_table",
+      "size": [1.6, 0.9, 0.76],
+      "color": "#6E5340",
+      "model": ""
+    },
+    {
+      "id": "dining_chair_ind",
+      "name": "Metal chair",
+      "category": "dining_chair",
+      "size": [0.45, 0.52, 0.85],
+      "clearance": [
+        {
+          "side": "back",
+          "depth": 0.35
+        }
+      ],
+      "color": "#4A4A4A",
+      "model": ""
+    },
+    {
+      "id": "bed_ind",
+      "name": "Steel-frame bed 160x200",
+      "category": "bed",
+      "size": [1.65, 2.05, 1],
+      "against_wall": true,
+      "anchor": true,
+      "clearance": [
+        {
+          "side": "left",
+          "depth": 0.55
+        },
+        {
+          "side": "right",
+          "depth": 0.55
+        },
+        {
+          "side": "front",
+          "depth": 0.6
+        }
+      ],
+      "color": "#4D4D4D",
+      "model": ""
+    },
+    {
+      "id": "nightstand_ind",
+      "name": "Crate nightstand",
+      "category": "nightstand",
+      "size": [0.45, 0.4, 0.55],
+      "against_wall": true,
+      "color": "#6E5340",
+      "model": ""
+    },
+    {
+      "id": "wardrobe_ind",
+      "name": "Open clothing rack",
+      "category": "wardrobe",
+      "size": [1.2, 0.5, 1.8],
+      "against_wall": true,
+      "anchor": true,
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.6
+        }
+      ],
+      "color": "#3B3B3B",
+      "model": ""
+    },
+    {
+      "id": "desk_ind",
+      "name": "Pipe desk 140x65",
+      "category": "desk",
+      "size": [1.4, 0.65, 0.76],
+      "against_wall": true,
+      "anchor": true,
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.75
+        }
+      ],
+      "color": "#5A4636",
+      "model": ""
+    },
+    {
+      "id": "desk_chair_ind",
+      "name": "Factory stool chair",
+      "category": "desk_chair",
+      "size": [0.5, 0.5, 0.9],
+      "color": "#2E2E2E",
+      "model": ""
+    },
+    {
+      "id": "bookshelf_ind",
+      "name": "Ladder shelf",
+      "category": "bookshelf",
+      "size": [1, 0.38, 1.8],
+      "against_wall": true,
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.6
+        }
+      ],
+      "color": "#3B3B3B",
+      "model": ""
+    },
+    {
+      "id": "sofa_japandi_low",
+      "name": "Low sofa",
+      "category": "sofa",
+      "size": [2, 0.9, 0.7],
+      "against_wall": true,
+      "anchor": true,
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.75
+        }
+      ],
+      "color": "#D9D2C3",
+      "model": ""
+    },
+    {
+      "id": "coffee_table_japandi",
+      "name": "Low tea table",
+      "category": "coffee_table",
+      "size": [1, 0.55, 0.35],
+      "color": "#7B5B3E",
+      "model": ""
+    },
+    {
+      "id": "tv_unit_japandi",
+      "name": "Low media bench + TV",
+      "category": "tv_unit",
+      "size": [1.7, 0.4, 1.15],
+      "against_wall": true,
+      "anchor": true,
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.5
+        }
+      ],
+      "color": "#7B5B3E",
+      "model": ""
+    },
+    {
+      "id": "rug_japandi",
+      "name": "Jute rug 200x140",
+      "category": "rug",
+      "size": [2, 1.4, 0.01],
+      "layer": "floor",
+      "color": "#C8B48F",
+      "model": ""
+    },
+    {
+      "id": "pouf_japandi",
+      "name": "Floor cushion pouf",
+      "category": "armchair",
+      "size": [0.55, 0.55, 0.4],
+      "color": "#A9A08E",
+      "model": ""
+    },
+    {
+      "id": "dining_table_japandi",
+      "name": "Round dining table",
+      "category": "dining_table",
+      "size": [1.1, 1.1, 0.74],
+      "color": "#7B5B3E",
+      "model": ""
+    },
+    {
+      "id": "bed_japandi_platform",
+      "name": "Platform bed 160x200",
+      "category": "bed",
+      "size": [1.75, 2.15, 0.35],
+      "against_wall": true,
+      "anchor": true,
+      "clearance": [
+        {
+          "side": "left",
+          "depth": 0.55
+        },
+        {
+          "side": "right",
+          "depth": 0.55
+        },
+        {
+          "side": "front",
+          "depth": 0.6
+        }
+      ],
+      "color": "#B89870",
+      "model": ""
+    },
+    {
+      "id": "nightstand_japandi",
+      "name": "Low side table",
+      "category": "nightstand",
+      "size": [0.4, 0.4, 0.35],
+      "against_wall": true,
+      "color": "#7B5B3E",
+      "model": ""
+    },
+    {
+      "id": "wardrobe_japandi",
+      "name": "Sliding-door wardrobe",
+      "category": "wardrobe",
+      "size": [1.4, 0.6, 2],
+      "against_wall": true,
+      "anchor": true,
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.5
+        }
+      ],
+      "color": "#E8E1D3",
+      "model": ""
+    },
+    {
+      "id": "desk_japandi",
+      "name": "Ash desk 120x60",
+      "category": "desk",
+      "size": [1.2, 0.6, 0.74],
+      "against_wall": true,
+      "anchor": true,
+      "clearance": [
+        {
+          "side": "front",
+          "depth": 0.75
+        }
+      ],
+      "color": "#C9AE86",
+      "model": ""
+    },
+    {
+      "id": "bonsai_low",
+      "name": "Low planter",
+      "category": "plant",
+      "size": [0.4, 0.4, 0.8],
+      "against_wall": true,
+      "color": "#4F7A52",
+      "model": ""
+    }
+  ]
+}
